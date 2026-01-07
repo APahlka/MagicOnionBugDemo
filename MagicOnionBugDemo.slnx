@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MagicOnionBugDemo.Shared/MagicOnionBugDemo.Shared.csproj" />
+  <Project Path="MagicOnionBugDemo.Server/MagicOnionBugDemo.Server.csproj" />
+  <Project Path="MagicOnionBugDemo.Client/MagicOnionBugDemo.Client.csproj" />
+</Solution>
